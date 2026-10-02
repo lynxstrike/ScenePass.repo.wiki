@@ -7,6 +7,10 @@
 - [[Mounting a Library]]
 - [[Scanning]]
 - [[Results and Manual Edits]]
+- [[Manual Edit]]
+- [[Bulk Review]]
+- [[Operation Modes]]
+- [[Right-Click Menus]]
 - [[Exporting and Sidecars]]
 
 **Using ScenePass**
@@ -19,6 +23,7 @@
 
 **More**
 - [[Settings Reference]]
+- [[Sidecar Import]]
 - [[Family Share]]
 - [[Mobile Remote]]
 - [[Command Line]]
