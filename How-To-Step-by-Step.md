@@ -32,7 +32,7 @@ Season and episode numbers come from the filename tag (e.g. `S01E03`), so make s
 
 ## Part 4: Choose what to detect
 
-At the top, pick the **Operation Mode**: **Intro + Recap**, **Intro**, or **Recap**.
+At the top, pick the **Operation Mode**: **Intro + Recap**, **Intro**, or **Recap** ([[Operation Modes]]).
 
 Optional tuning before you scan:
 
@@ -56,8 +56,8 @@ Optional tuning before you scan:
 ## Part 6: Review the results
 
 1. Open the **Results** tab. Green = deployed, **Orange = Hold** (needs your review).
-2. Right-click a held episode: **Manual Edit…** to adjust with a VLC preview, or **Confirm Held** to accept it.
-3. For a whole season with small drift, use **Bulk Review** and its Fill Down, offset and duration tools.
+2. Right-click a held episode: **Manual Edit…** to adjust with a VLC preview ([[Manual Edit]]), or **Confirm Held** to accept it. Every right-click action is listed in [[Right-Click Menus]].
+3. For a whole season with small drift, use [[Bulk Review]] and its Fill Down, offset and duration tools.
 4. For episodes with nothing detected, **Confirm No-Segment Episode(s)** once you've checked.
 5. Check the Dashboard's **Needs your review** card, and **Review first** jumps to the first held episode.
 6. Use **Timeline** to see detected intro/recap bars on an episode.
@@ -96,7 +96,7 @@ Check the colours with the **Color Legend** button. ([[Results and Manual Edits]
 2. On the Dashboard click **+ Schedule scan**, tick what to scan, then **Save scheduled scan**.
 3. Optional: **Scan New on a schedule**, and **Launch ScenePass for scheduled scans when it is closed** (uses Windows Task Scheduler).
 
-([[Scheduled Scans]])
+([[Scheduled Scans]]: Pause, Edit, Cancel, Resume, reports)
 
 ### Health
 
@@ -111,6 +111,7 @@ Run **🩺 Health Scan** now and then to catch drift between files, database, si
 - **More than one PC on the same library?** Turn on [[Family Share]] on each.
 - **Check scans from your phone**: **Settings → Remote** → Status page On, scan the QR code. ([[Mobile Remote]])
 - **Customise the look**: **Settings → Appearance** (themes, colours). Rearrange the Dashboard with **Customize**.
+- **Already have markers from another tool?** [[Sidecar Import]].
 - **Automation**: the [[Command Line]].
 - **Updates**: **⬆ Updates** lights up when a new version is available. ([[Application Updates]])
 

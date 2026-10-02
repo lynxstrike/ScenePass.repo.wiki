@@ -13,8 +13,8 @@ Or go page by page:
 1. [[Installing ScenePass]]
 2. [[Dependencies]]: download the tools ScenePass needs
 3. [[Mounting a Library]]
-4. [[Scanning]]
-5. [[Results and Manual Edits]]: review what was found
+4. [[Scanning]] and [[Operation Modes]]
+5. [[Results and Manual Edits]]: review what was found ([[Manual Edit]], [[Bulk Review]], [[Right-Click Menus]])
 6. [[Exporting and Sidecars]]: get the markers to your player
 
 ## Everyday use
@@ -29,6 +29,7 @@ Or go page by page:
 ## Going further
 
 - [[Settings Reference]]
+- [[Sidecar Import]]
 - [[Family Share]]
 - [[Mobile Remote]]
 - [[Command Line]]

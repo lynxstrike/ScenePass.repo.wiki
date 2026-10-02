@@ -1,5 +1,7 @@
 # Results and Manual Edits
 
+Details: [[Manual Edit]] · [[Bulk Review]] · [[Right-Click Menus]]
+
 The **Results** tab (named after your Operation Mode) lists intro/recap entry, exit, duration and precision. Right-click episodes for actions. Most act on the ticked episodes, or on the row you clicked if none are ticked.
 
 ## Status
