@@ -4,6 +4,10 @@ Details: [[Manual Edit]] · [[Bulk Review]] · [[Right-Click Menus]]
 
 The **Results** tab (named after your Operation Mode) lists intro/recap entry, exit, duration and precision. Right-click episodes for actions. Most act on the ticked episodes, or on the row you clicked if none are ticked.
 
+## Finding held episodes
+
+The **status box** at the top of the tab (next to the search bar) filters the table: **All, Deployed All / Intro / Recap, Hold All / Intro / Recap**. If it says *Deployed All* you only see deployed rows, so switch it to **Hold All** to find episodes waiting for review. The counts line under the search bar shows how many of each you have.
+
 ## Status
 
 - **Green (Deployed)**: marker files are on disk.

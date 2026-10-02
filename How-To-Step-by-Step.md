@@ -55,8 +55,13 @@ Optional tuning before you scan:
 
 ## Part 6: Review the results
 
-1. Open the **Results** tab. Green = deployed, **Orange = Hold** (needs your review).
-2. Right-click a held episode: **Manual Edit…** to adjust with a VLC preview ([[Manual Edit]]), or **Confirm Held** to accept it. Every right-click action is listed in [[Right-Click Menus]].
+1. Open the **Results** tab. It is the tab named after your Operation Mode, usually **Intro + Recap**, between *Dashboard* and *Engine System Pipeline Output*.
+2. Use the status box at the top (it may say **Deployed All**) to choose what you see:
+   - **Deployed**: ScenePass was confident and already wrote the markers. Nothing to do.
+   - **Hold**: ScenePass wasn't sure, so it withheld the markers until you decide. **Choose Hold All** to see the episodes that need your review.
+   - The line under the search bar shows the counts, e.g. `Deployed [I:75, R:55] · Hold [I:187, R:169]` (I = intro, R = recap).
+   - The green and blue times are just the intro and recap colours, not a status.
+3. Right-click a held episode: **Manual Edit…** to adjust with a VLC preview ([[Manual Edit]]), or **Confirm Held** to accept it. Every right-click action is listed in [[Right-Click Menus]].
 3. For a whole season with small drift, use [[Bulk Review]] and its Fill Down, offset and duration tools.
 4. For episodes with nothing detected, **Confirm No-Segment Episode(s)** once you've checked.
 5. Check the Dashboard's **Needs your review** card, and **Review first** jumps to the first held episode.
