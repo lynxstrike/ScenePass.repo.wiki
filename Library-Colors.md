@@ -14,7 +14,7 @@ Click **🎨 Color Legend** for the live reference. Colours can be customised in
 | Two colours | Left half = show state, right half = not scanned (some episodes never scanned) |
 | Awaiting confirmation (yellow) | Held results, no-segment episodes, or an intro waiting for a second season episode |
 | Episode pending (yellow) | Not scanned in a show that already has scanned episodes |
-| Verify-hold | Detected but withheld. Double-click to review |
+| Verify-hold | Detected but withheld. Double-click to review (in the Results tab, held rows are found with the status box, not by colour) |
 | Opening conflict | Detected opening layout conflicts with the declared one |
 | Missing file | The media file is no longer on disk |
 | Dimmed show | No TVDB link (only when the overlay indicator is on) |

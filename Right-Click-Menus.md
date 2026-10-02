@@ -38,7 +38,7 @@ Right-click one or more episodes. Most actions use the **ticked** episodes, or j
 | **▶ Play with VLC** | Plays the episode. |
 | **📊 Timeline** | Popup with intro/recap bars along the episode, times, confidence and Hold/Deployed status. Follows the episode you select. |
 | **🗑 Clear Intro / Clear Recap / Clear Intro & Recap** | Removes detected boundaries for the selection so a scan can re-derive them. |
-| **Confirm Held** | Accepts orange (Hold) results and deploys them. |
+| **Confirm Held** | Accepts held (Hold) results and deploys them. |
 | **Mark as Held** | Demotes deployed episodes back to Hold and un-deploys their markers. |
 | **Confirm / Unconfirm No-Segment Episode(s)** | For episodes with neither intro nor recap. |
 | **Set Intro/Recap for N Checked Episode(s)…** | One identical window for every ticked episode ([[Manual Edit]]). |

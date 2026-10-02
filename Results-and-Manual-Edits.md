@@ -10,8 +10,10 @@ The **status box** at the top of the tab (next to the search bar) filters the ta
 
 ## Status
 
-- **Green (Deployed)**: marker files are on disk.
-- **Orange (Hold)**: detected, waiting for your confirmation. Markers are withheld from your player.
+- **Deployed**: marker files are on disk and your player will skip using them.
+- **Hold**: detected, waiting for your confirmation. Markers are withheld from your player.
+
+Deployed and Hold rows are **not** told apart by colour in this table. Use the status box to switch between them. The green and blue times are only the intro and recap colours.
 - **Violet name**: a human confirmed or edited every detected boundary.
 - **Half violet**: one boundary confirmed, the other still open (violet + green = intro open, violet + blue = recap open).
 
@@ -24,7 +26,7 @@ Use the **Deployed / Hold** and **Precision** filters to narrow the list. `≤ 0
 | **Manual Edit…** | Set boundaries by hand, with a VLC preview per boundary. Logged to the gold ledger. |
 | **Timeline** | Popup showing detected intro/recap as bars along the episode. |
 | **Clear Intro / Clear Recap** | Remove detected boundaries. |
-| **Confirm Held** | Accept orange results and deploy them. |
+| **Confirm Held** | Accepts held results and deploys them. |
 | **Mark as Held** | Demote deployed episodes back to Hold and un-deploy their markers. |
 | **Confirm / Unconfirm No-Segment Episode(s)** | For episodes with neither intro nor recap: mark "nothing to deploy here". |
 | **Set Intro/Recap for N Checked…** | Apply one window to every ticked episode. |
