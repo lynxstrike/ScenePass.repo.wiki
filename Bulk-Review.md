@@ -24,6 +24,10 @@ Bulk Review is a table for checking and fixing many episodes of **one season** a
 | **Fill Down** | Copies one column's value from the active row into every other ticked row. |
 | **Offset Intro Entry / Offset Intro Exit** | (Intro only) Shifts each row's own entry or exit by a shared amount. Good for a systematic bias across a season. |
 | **Set Intro Duration** | (Intro only) Sets each row's exit to its own entry plus a shared duration. |
+| **Recap Starts After Intro** / **Intro Starts After Recap** | (When the window shows both) Each row's recap entry = its own intro exit + a gap (0.20 s by default), or the mirror for recap-then-intro shows. |
+| **Recap Ends Before Intro** | Recap exit = intro entry − the same gap, when the intro is right and the recap was cut short. |
+
+Rows where a result would cross the other edge of the segment are left as they were and marked red.
 
 ## Appearance
 

@@ -6,12 +6,12 @@ Hover almost any button for a tooltip.
 
 - **Intro + Recap / Intro / Recap**: which segments are detected.
 - 🎨 **Color Legend**: see [[Library Colors]].
-- ❓ **Help**: built-in guide with search.
+- ❓ **Help**: built-in guide with search. Its **˅** arrow opens **Help Guide** and **About ScenePass** (version, engine revision, build date, **Copy Info** for bug reports).
 - ⬆ **Updates**: see [[Application Updates]].
 - ⚙ **Settings**: see [[Settings Reference]].
 - 🔔 **Monitor**: see [[Monitor and System Tray]].
 
-Action row: 🔍 Scan, ✨ Scan New, ⚡ Force Scan, 📂 Export, 🗑 Delete Sidecars, 🏅 Reapply Gold Ledger, 🩺 Health Scan.
+Action row: 🔍 Scan, ✨ Scan New, ⚡ Force Scan, ⚡ Force Scan (read chapters), 📂 Export, 🗑 Delete Sidecars, 🏅 Reapply Gold Ledger, 🩺 Health Scan.
 
 ## Library panel (left)
 

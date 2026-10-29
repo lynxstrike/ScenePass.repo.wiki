@@ -15,9 +15,8 @@ A complete walkthrough, in order. Each step links to a reference page if you wan
 On first run ScenePass opens **Settings → Dependencies**.
 
 1. Click **Download** on each row: FFmpeg, Chromaprint fpcalc, VLC, Tesseract-OCR and Whisper models.
-2. Optional: pick a Whisper size with the slider (`tiny.en` is the default). Larger is more accurate and slower.
-3. Optional, NVIDIA card only: download the **CUDA runtime** so Whisper runs on the GPU.
-4. Make sure every row shows a valid (green) status, then click **OK**.
+2. Optional, NVIDIA card only: download the **CUDA runtime** so Whisper runs on the GPU.
+3. Make sure every row shows a valid (green) status, then click **OK**.
 
 Everything lands inside ScenePass's own `Dependencies\` folder. ([[Dependencies]])
 
@@ -37,11 +36,10 @@ At the top, pick the **Operation Mode**: **Intro + Recap**, **Intro**, or **Reca
 Optional tuning before you scan:
 
 - **Settings → Intro**: worker threads (more = faster, more CPU).
-- **Settings → Recap**: tick extra recap languages and review the phrase table.
-- **Settings → Exclusions**: add anything to skip (trailers, sync folders).
-- **Settings → Library → Chapter Detection**: *Engine* (default) or *Chapters*.
+- **Settings → Exclusions**: add anything to skip (trailers, sync folders); **Count matches** checks each pattern.
 - **Settings → General → Marker Deployment Options**: choose `.sp.json`, `.edl` and/or chapter files.
-- **Settings → General → Hardware Acceleration**: NVDEC / Quick Sync decode.
+
+Recap languages and phrases are built in, and the video decoder (graphics card or CPU) is chosen automatically.
 
 ## Part 5: Scan
 
@@ -64,7 +62,7 @@ Optional tuning before you scan:
 3. Right-click a held episode: **Manual Edit…** to adjust with a VLC preview ([[Manual Edit]]), or **Confirm Held** to accept it. Every right-click action is listed in [[Right-Click Menus]].
 3. For a whole season with small drift, use [[Bulk Review]] and its Fill Down, offset and duration tools.
 4. For episodes with nothing detected, **Confirm No-Segment Episode(s)** once you've checked.
-5. Check the Dashboard's **Needs your review** card, and **Review first** jumps to the first held episode.
+5. Check the Dashboard's **Needs your review** card, and **Check them** jumps to the first one.
 6. Use **Timeline** to see detected intro/recap bars on an episode.
 
 Check the colours with the **Color Legend** button. ([[Results and Manual Edits]], [[Library Colors]])

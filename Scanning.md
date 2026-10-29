@@ -6,8 +6,8 @@ Tick episodes in the Library tree (ticking a library, show or season includes ev
 |---|---|
 | **Scan** | Normal scan of the ticked selection. Skips episodes already cached. |
 | **Scan New** | Everything that still needs work in the current Operation Mode, across all libraries. A list opens first so you can untick what should wait. |
-| **Force Scan** | Re-fingerprints from scratch, ignoring caches and sidecars, and overwrites sidecar files. |
-| **Force Scan (read chapters / ignore chapters)** | Force Scan with the opposite chapter handling, for this scan only. |
+| **Force Scan** | Re-fingerprints from scratch, ignoring caches and sidecars, and overwrites sidecar files. Embedded chapters are ignored, as on every scan. |
+| **Force Scan (read chapters)** | The only scan that reads embedded chapters: an embedded "Intro"/"Recap" chapter mark is used directly, and the engine runs only where there is none. Chapters are wrong more often than not, so every other scan ignores them. Greyed out while [[Family Share]] is on. |
 
 **Operation Mode** (top row): *Intro + Recap*, *Intro*, or *Recap*.
 
@@ -16,7 +16,7 @@ Starting a scan lists it on the Dashboard under Scheduled Scans and clears your 
 ## How detection works
 
 - **Intro**: audio fingerprinting (Chromaprint) compared across the whole season, cross-checked with silence and black-frame cues.
-- **Recap**: tries embedded subtitles first, then Whisper speech-to-text, then OCR on burned-in cards.
+- **Recap**: tries embedded subtitles first, then Whisper speech-to-text, then OCR on burned-in cards. Phrases and languages are built in (English, Spanish, French, German, Italian, Portuguese, Dutch, Danish, Swedish, Norwegian and Finnish, always on); each episode is analysed in the language of its own default audio track.
 - **Confidence tiers**: confident results deploy. Uncertain ones go on **Hold** until you confirm them ([[Results and Manual Edits]]).
 
 No setting changes what the engine detects. Thresholds are fixed so every PC sharing a library gets identical results. Settings only change speed, scope and appearance.
@@ -33,9 +33,9 @@ Once you confirm a Hold or manually edit an intro or recap, even Force Scan won'
 
 ## Scan settings
 
-- **Settings → Intro**: worker threads (speed vs CPU use).
-- **Settings → Recap**: extra languages and the recap phrase table (markers).
-- **Settings → Library → Chapter Detection**: *Engine* (default) or *Chapters* (use embedded Intro/Recap chapter marks).
+- **Settings → Intro**: worker threads (speed vs CPU use). Recap detection uses the same number.
+
+Recap detection has no settings, and video decoding picks the graphics card or CPU by itself.
 
 ## Gold ledger precheck
 

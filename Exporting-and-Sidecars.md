@@ -26,6 +26,8 @@ Choose which formats are written under **Settings → General → Marker Deploym
 
 - **Reapply Gold Ledger** (toolbar): re-applies every human decision to files currently in the library without re-scanning. This is the disaster-recovery path.
 - **Import Ledger** (Settings → Library): merges a ledger from another ScenePass copy. Entries for episodes you don't have sit dormant until a matching file shows up.
+- **Export Confirmations** (Settings → Library): saves every decision you made by hand to a `.spconfirm.json` file, choosing shows, seasons and episodes first. Episodes are identified by show and `SxxEyy` tag, not path, so a copy with a **different encode** can use it.
+- **Import Confirmations** (Settings → Library): reads that file in another copy and shows a report first (to confirm, held, conflict, already the same, skipped, not found). Your own confirmations there are never overwritten, a value from a file whose length differs by more than 10% arrives held, and a backup is made before anything is written.
 
 ## Recovery layers
 

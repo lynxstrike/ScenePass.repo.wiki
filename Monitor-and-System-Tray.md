@@ -19,4 +19,4 @@ Monitor remembers what it has seen, so episodes added while ScenePass was closed
 
 ## Tray
 
-Right-click the tray icon for **Show Window**, **Refresh Now** or **Quit**. Double-click to restore the window. The icon appears and disappears with the Monitor toggle.
+Right-click the tray icon for **Show Window**, **Refresh Now**, **About ScenePass** or **Quit**. Double-click to restore the window. The icon appears and disappears with the Monitor toggle.

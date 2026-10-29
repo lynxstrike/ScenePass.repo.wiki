@@ -6,6 +6,8 @@
 
 **A scan or button asks me to wait for the library refresh.** A refresh is running, possibly in the background (look for ⏳ in the status bar). Choose **Continue** and the action starts when it finishes.
 
+**A network drive isn't there at start-up (NAS off, away from home).** ScenePass waits at most 3 seconds for each library drive, then opens with that library marked *Drive not connected*. When the drive comes back, its colours update by themselves.
+
 **A scan paused and says "library offline".** The library's drive disappeared. Once it's back, resume from Scheduled Scans on the Dashboard.
 
 **A season is skipped or marked ⟳ with another PC's name.** [[Family Share]] is on and another PC is scanning it. Your scan waits and continues when it's free. Nothing is scanned twice.
@@ -22,4 +24,4 @@
 
 ## Asking for help
 
-Open an [issue](https://github.com/lynxstrike/ScenePass.repo/issues) and **attach the latest log** from the `logs\` folder (or **Settings → General → Open Current Log**). Set the log level to **DEBUG** in Settings for more detail.
+Open an [issue](https://github.com/lynxstrike/ScenePass.repo/issues) and **attach the latest log** from the `logs\` folder (or **Settings → General → Open Current Log**), plus the details from **❓ Help ˅ → About ScenePass → Copy Info** (version, engine revision, build date). Set the log level to **DEBUG** in Settings for more detail.
